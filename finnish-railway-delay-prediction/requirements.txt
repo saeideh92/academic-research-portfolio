@@ -1,0 +1,13 @@
+jupyterlab
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+lightgbm
+catboost
+matplotlib
+seaborn
+plotly
+joblib
+openpyxl
